@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Nacho.Music.API</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Nacho.Music.Entities\Nacho.Music.Entities.csproj" />
+    <ProjectReference Include="..\Nacho.Music.DAL\Nacho.Music.DAL.csproj" />
+    <ProjectReference Include="..\Nacho.Music.BLL\Nacho.Music.BLL.csproj" />
+  </ItemGroup>
+
+</Project>

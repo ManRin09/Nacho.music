@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Nacho.Music.BLL</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Nacho.Music.Entities\Nacho.Music.Entities.csproj" />
+    <ProjectReference Include="..\Nacho.Music.DAL\Nacho.Music.DAL.csproj" />
+  </ItemGroup>
+
+</Project>

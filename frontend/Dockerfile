@@ -1,0 +1,16 @@
+# ── Stage 1: Build ────────────────────────────────────────────
+FROM node:20-alpine AS build
+WORKDIR /app
+
+COPY package.json package-lock.json* ./
+RUN npm install
+
+COPY . .
+RUN npx ng build --configuration=production
+
+# ── Stage 2: Serve ────────────────────────────────────────────
+FROM nginx:alpine AS runtime
+COPY --from=build /app/dist/nacho-music-frontend/browser /usr/share/nginx/html
+
+EXPOSE 4200
+CMD ["nginx", "-g", "daemon off;"]
